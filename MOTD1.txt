@@ -5,9 +5,8 @@
 <size=16><color=#A0FFA0>Almost everything is working in this project.</color></size>
 
 <size=20><b><color=#FF6A00>ISSUES</color></b></size>
-<size=16>• <b><color=#FF4C4C>Horror Phases</color></b> are broken</size>
 <size=16>• <b><color=#FFD24C>Sandbox</color></b> is broken</size>
-<size=14><i><color=#C0C0C0>Sandbox technically works, but is still broken.</color></i></size>
+<size=16>• <b><color=#FFD24C>Horror Phases</color></b> are broken</size>
 
 <size=20><b><color=#5DA9FF>HOW TO CHANGE MOTD</color></b></size>
 <size=15><color=#6CFF6C>1.</color> Create a GitHub account</size>
@@ -16,4 +15,3 @@
 <size=15><color=#6CFF6C>4.</color> Replace it in the TextDownloader script</size>
 
 <size=18><color=#4CFF88>Thank you for using my project.</color></size>
-
